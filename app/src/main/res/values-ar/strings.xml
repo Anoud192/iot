@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">أكوا غارد</string>
+    <string name="app_subtitle">كشف تسرب المياه الذكي</string>
+
+    <string name="tab_dashboard">لوحة التحكم</string>
+    <string name="tab_history">السجل</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="status_safe">آمن</string>
+    <string name="status_safe_sub">لا توجد رطوبة فوق الحد المسموح.</string>
+    <string name="status_leak">تم اكتشاف تسرب مياه</string>
+    <string name="status_leak_sub">يرجى فحص موقع المستشعر فوراً.</string>
+
+    <string name="moisture_label">قراءة الرطوبة</string>
+    <string name="raw">قراءة خام</string>
+
+    <string name="connection_connected">متصل بـ MQTT</string>
+    <string name="connection_connecting">جاري الاتصال…</string>
+    <string name="connection_failed">فشل الاتصال</string>
+    <string name="connection_demo">وضع العرض</string>
+    <string name="connection_offline">غير متصل</string>
+
+    <string name="threshold">الحد</string>
+    <string name="sensor">المستشعر</string>
+    <string name="updated">آخر تحديث</string>
+
+    <string name="action_refresh">تحديث</string>
+    <string name="action_simulate_leak">محاكاة التسرب</string>
+    <string name="action_test_notification">اختبار التنبيه</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="action_save">حفظ وإعادة الاتصال</string>
+
+    <string name="leak_notif_title">تنبيه تسرب مياه</string>
+    <string name="leak_notif_text">تم اكتشاف رطوبة في المستشعر. اضغط لعرض التفاصيل.</string>
+
+    <string name="section_mqtt">وسيط MQTT</string>
+    <string name="section_detection">إعدادات الكشف</string>
+    <string name="section_language">اللغة</string>
+
+    <string name="field_broker_host">عنوان الوسيط</string>
+    <string name="field_broker_port">منفذ الوسيط</string>
+    <string name="field_topic">موضوع الاشتراك</string>
+    <string name="field_threshold">حد التسرب (0–1023)</string>
+
+    <string name="demo_mode_title">وضع العرض التجريبي</string>
+    <string name="demo_mode_subtitle">محاكاة المستشعر عند عدم توفر العتاد.</string>
+
+    <string name="history_title">سجل أحداث التسرب</string>
+    <string name="history_count_zero">لا توجد أحداث مسجلة</string>
+    <string name="history_count_one">حدث واحد مسجل</string>
+    <string name="history_count_many">%1$d أحداث مسجلة</string>
+    <string name="empty_history">لا توجد أحداث تسرب مسجلة بعد.</string>
+
+    <string name="recent_readings">القراءات الأخيرة (قاعدة بيانات محلية)</string>
+    <string name="local_db_count">قاعدة البيانات · %1$d سجل</string>
+
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+
+    <string name="severity_warning">تحذير</string>
+    <string name="severity_high">مرتفع</string>
+    <string name="severity_critical">حرج</string>
+
+    <string name="settings_footer">يقوم المستشعر بإرسال بيانات JSON من النوع {\"moisture\":840,\"sensorId\":\"kitchen-1\"} إلى الموضوع المحدد. يتم تخزين كل قراءة محلياً عبر Room (SQLite). يتم إطلاق التنبيه عند تجاوز الرطوبة للحد المسموح.</string>
+</resources>
